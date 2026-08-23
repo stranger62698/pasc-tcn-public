@@ -1,0 +1,7 @@
+﻿class_id,class_name,fid,endpoint_abs_mm,roughness_mm,selection_rule
+0,Stable,191567,6.47,3.32,closest to within-class median endpoint magnitude and second-difference roughness
+1,Linear,568035,88.02,4.439999999999997,closest to within-class median endpoint magnitude and second-difference roughness
+2,Piecewise,546340,75.47,3.5350000000000055,closest to within-class median endpoint magnitude and second-difference roughness
+3,Decelerating,703798,80.92,3.9450000000000007,closest to within-class median endpoint magnitude and second-difference roughness
+4,Accelerating,12324,79.47,4.640000000000002,closest to within-class median endpoint magnitude and second-difference roughness
+5,Undefined,197918,13.97,4.3149999999999995,closest to within-class median endpoint magnitude and second-difference roughness

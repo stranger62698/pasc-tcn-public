@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.730112pt" height="359.03952pt" viewBox="0 0 516.730112 359.03952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-08-23T10:34:52.105827</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.7.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 359.03952
+L 516.730112 359.03952
+L 516.730112 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.395094 121.957668
+L 224.572472 121.957668
+L 224.572472 30.715025
+L 29.395094 30.715025
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m8a0901ea3c" d="M 0 0
+L 0 2.5
+" style="stroke: #4d4d4d; stroke-width: 0.65"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="49.356417" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="49.356417" y="133.233543" transform="rotate(-0 49.356417 133.233543)">2</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="71.535664" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="71.535664" y="133.233543" transform="rotate(-0 71.535664 133.233543)">4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="93.714912" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="93.714912" y="133.233543" transform="rotate(-0 93.714912 133.233543)">6</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="115.894159" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="115.894159" y="133.233543" transform="rotate(-0 115.894159 133.233543)">8</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="138.073407" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="138.073407" y="133.233543" transform="rotate(-0 138.073407 133.233543)">10</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="160.252654" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="160.252654" y="133.233543" transform="rotate(-0 160.252654 133.233543)">12</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="182.431902" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="182.431902" y="133.233543" transform="rotate(-0 182.431902 133.233543)">14</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="204.611149" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="204.611149" y="133.233543" transform="rotate(-0 204.611149 133.233543)">16</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="126.983783" y="144.629762" transform="rotate(-0 126.983783 144.629762)">Epoch</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <path d="M 29.395094 104.895189
+L 224.572472 104.895189
+" clip-path="url(#p1b8f251d4c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="mdf232f3ec9" d="M 0 0
+L -2.5 0
+" style="stroke: #4d4d4d; stroke-width: 0.65"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="29.395094" y="104.895189" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.395094" y="107.533126" transform="rotate(-0 23.395094 107.533126)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <path d="M 29.395094 80.302046
+L 224.572472 80.302046
+" clip-path="url(#p1b8f251d4c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="29.395094" y="80.302046" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.395094" y="82.939983" transform="rotate(-0 23.395094 82.939983)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <path d="M 29.395094 55.708903
+L 224.572472 55.708903
+" clip-path="url(#p1b8f251d4c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="29.395094" y="55.708903" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.395094" y="58.346841" transform="rotate(-0 23.395094 58.346841)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <path d="M 29.395094 31.115761
+L 224.572472 31.115761
+" clip-path="url(#p1b8f251d4c)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="29.395094" y="31.115761" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="23.395094" y="33.753698" transform="rotate(-0 23.395094 33.753698)">0.8</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="8.2755" y="76.336346" transform="rotate(-90 8.2755 76.336346)">Loss</text>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 38.266793 34.862418
+L 49.356417 72.724558
+L 60.44604 86.724215
+L 71.535664 98.955588
+L 82.625288 103.228951
+L 93.714912 106.114574
+L 104.804535 108.659999
+L 115.894159 110.405929
+L 126.983783 112.877877
+L 138.073407 113.414886
+L 149.16303 114.246585
+L 160.252654 114.050779
+L 171.342278 114.877533
+L 182.431902 116.808717
+L 193.521526 117.779734
+L 204.611149 117.423852
+L 215.700773 117.810275
+" clip-path="url(#p1b8f251d4c)" style="fill: none; stroke: #0f4d92; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.395094 121.957668
+L 29.395094 30.715025
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 29.395094 121.957668
+L 224.572472 121.957668
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #272727; font: 700 8.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="5.973808" y="24.952272" transform="rotate(-0 5.973808 24.952272)">a</text>
+   </g>
+   <g id="text_16">
+    <text style="font: 8px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="126.983783" y="24.715025" transform="rotate(-0 126.983783 24.715025)">M1源域预训练训练损失</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_18">
+     <path d="M 172.212472 39.890775
+L 179.012472 39.890775
+L 185.812472 39.890775
+" style="fill: none; stroke: #0f4d92; stroke-width: 1.45; stroke-linecap: square"/>
+    </g>
+    <g id="text_17">
+     <text style="font: 6.8px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="191.252472" y="42.270775" transform="rotate(-0 191.252472 42.270775)">训练损失</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 267.318807 121.957668
+L 462.496186 121.957668
+L 462.496186 30.715025
+L 267.318807 30.715025
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="287.28013" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="287.28013" y="133.233543" transform="rotate(-0 287.28013 133.233543)">2</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="309.459377" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="309.459377" y="133.233543" transform="rotate(-0 309.459377 133.233543)">4</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="331.638625" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="331.638625" y="133.233543" transform="rotate(-0 331.638625 133.233543)">6</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="353.817873" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="353.817873" y="133.233543" transform="rotate(-0 353.817873 133.233543)">8</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="375.99712" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="375.99712" y="133.233543" transform="rotate(-0 375.99712 133.233543)">10</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="398.176368" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="398.176368" y="133.233543" transform="rotate(-0 398.176368 133.233543)">12</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="420.355615" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="420.355615" y="133.233543" transform="rotate(-0 420.355615 133.233543)">14</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m8a0901ea3c" x="442.534863" y="121.957668" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="442.534863" y="133.233543" transform="rotate(-0 442.534863 133.233543)">16</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="364.907496" y="144.629762" transform="rotate(-0 364.907496 144.629762)">Epoch</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_27">
+      <path d="M 267.318807 120.223977
+L 462.496186 120.223977
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="120.223977" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="122.861915" transform="rotate(-0 261.318807 122.861915)">0.75</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_29">
+      <path d="M 267.318807 103.010717
+L 462.496186 103.010717
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="103.010717" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="105.648655" transform="rotate(-0 261.318807 105.648655)">0.80</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_31">
+      <path d="M 267.318807 85.797457
+L 462.496186 85.797457
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="85.797457" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="88.435394" transform="rotate(-0 261.318807 88.435394)">0.85</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_33">
+      <path d="M 267.318807 68.584197
+L 462.496186 68.584197
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="68.584197" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="71.222134" transform="rotate(-0 261.318807 71.222134)">0.90</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_35">
+      <path d="M 267.318807 51.370937
+L 462.496186 51.370937
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="51.370937" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="54.008874" transform="rotate(-0 261.318807 54.008874)">0.95</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_37">
+      <path d="M 267.318807 34.157677
+L 462.496186 34.157677
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#mdf232f3ec9" x="267.318807" y="34.157677" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.65"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="fill: #4d4d4d; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="261.318807" y="36.795614" transform="rotate(-0 261.318807 36.795614)">1.00</text>
+     </g>
+    </g>
+    <g id="text_33">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="242.328932" y="76.336346" transform="rotate(-90 242.328932 76.336346)">验证Macro-F1</text>
+    </g>
+   </g>
+   <g id="line2d_39">
+    <path d="M 276.190506 94.416452
+L 287.28013 66.081367
+L 298.369754 46.422222
+L 309.459377 46.528362
+L 320.549001 48.22323
+L 331.638625 43.899238
+L 342.728249 50.921877
+L 353.817873 43.748623
+L 364.907496 40.704878
+L 375.99712 42.163361
+L 387.086744 44.376905
+L 398.176368 42.079631
+L 409.265991 42.612324
+L 420.355615 43.090639
+L 431.445239 43.780698
+L 442.534863 41.695539
+L 453.624486 41.498652
+" clip-path="url(#pdf7bfe33bc)" style="fill: none; stroke: #0f4d92; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 267.318807 121.957668
+L 267.318807 30.715025
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 267.318807 121.957668
+L 462.496186 121.957668
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.75; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 372.777474 47.012844
+Q 369.624487 44.485653 366.471501 41.958463
+" style="fill: none; stroke: #767676; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_34">
+    <text style="font: 6.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(368.907496 55.216247)">best=0.981</text>
+    <text style="font: 6.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(368.907496 62.704878)">epoch 9</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #272727; font: 700 8.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="243.897522" y="24.952272" transform="rotate(-0 243.897522 24.952272)">b</text>
+   </g>
+   <g id="text_36">
+    <text style="font: 8px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="364.907496" y="24.715025" transform="rotate(-0 364.907496 24.715025)">M1源域预训练验证性能</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m3d6bb2b3aa" d="M 0 2.12132
+C 0.562581 2.12132 1.102195 1.897805 1.5 1.5
+C 1.897805 1.102195 2.12132 0.562581 2.12132 0
+C 2.12132 -0.562581 1.897805 -1.102195 1.5 -1.5
+C 1.102195 -1.897805 0.562581 -2.12132 0 -2.12132
+C -0.562581 -2.12132 -1.102195 -1.897805 -1.5 -1.5
+C -1.897805 -1.102195 -2.12132 -0.562581 -2.12132 0
+C -2.12132 0.562581 -1.897805 1.102195 -1.5 1.5
+C -1.102195 1.897805 -0.562581 2.12132 0 2.12132
+z
+" style="stroke: #b64342"/>
+    </defs>
+    <g clip-path="url(#pdf7bfe33bc)">
+     <use xlink:href="#m3d6bb2b3aa" x="364.907496" y="40.704878" style="fill: #b64342; stroke: #b64342"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_9">
+    <path d="M 308.524225 321.45159
+L 462.496186 321.45159
+L 462.496186 167.479629
+L 308.524225 167.479629
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p970e80a66b)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAANYAAADWCAYAAACt43wuAAAC8UlEQVR4nO3VMUpdURhG0RivYPs6J6KFYJXp2MXCwgForRMSK3EmErAMQZ/XKRzBzSHPtUbwFf8+Z+/v67r++E+8bd9nTxiy7P+cPWEnbU5/z54wzAVAQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBBYZg/4jGXfO/DVNsfnsycMe3m6mz1hmEuFgLAgICwICAsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCCwzB6wizZnl7MnDPvzeDt7wrC37fvsCcP8WBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEFj+vW5nbxh29Otq9oQhLw/XsyfspHWdvWCcHwsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCAgLAgICwLCgoCwICAsCAgLAsKCgLAgICwICAsCwoKAsCAgLAgICwLCgsDe4cnFOnvEqOf7m9kThhws3qvvzgVAQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBAQFgSEBQFhQUBYEBAWBIQFAWFBQFgQEBYEhAUBYUFAWBD4AAb/Hl2EpV/iAAAAAElFTkSuQmCC" id="imagef1d5d0080a" transform="scale(1 -1) translate(0 -154.08)" x="308.524225" y="-167.37159" width="154.08" height="154.08"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_17">
+     <g id="line2d_40">
+      <defs>
+       <path id="m4e15f652d8" d="M 0 0
+L 0 3
+" style="stroke: #1f1f1f; stroke-width: 0.75"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4e15f652d8" x="323.921421" y="321.45159" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="326.947538" y="332.273333" transform="rotate(-35 326.947538 332.273333)">稳定型</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#m4e15f652d8" x="354.715813" y="321.45159" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="357.74193" y="332.273333" transform="rotate(-35 357.74193 332.273333)">线性型</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#m4e15f652d8" x="385.510205" y="321.45159" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="388.536323" y="332.273333" transform="rotate(-35 388.536323 332.273333)">分段型</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#m4e15f652d8" x="416.304597" y="321.45159" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="419.330715" y="332.273333" transform="rotate(-35 419.330715 332.273333)">减速型</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#m4e15f652d8" x="447.098989" y="321.45159" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="450.125107" y="332.273333" transform="rotate(-35 450.125107 332.273333)">加速型</text>
+     </g>
+    </g>
+    <g id="text_42">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="385.510205" y="354.729645" transform="rotate(-0 385.510205 354.729645)">预测类别</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_11">
+     <g id="line2d_45">
+      <defs>
+       <path id="m561d0e202c" d="M 0 0
+L -3 0
+" style="stroke: #1f1f1f; stroke-width: 0.75"/>
+      </defs>
+      <g>
+       <use xlink:href="#m561d0e202c" x="308.524225" y="182.876825" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="302.024225" y="185.514762" transform="rotate(-0 302.024225 185.514762)">稳定型</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m561d0e202c" x="308.524225" y="213.671217" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="302.024225" y="216.309154" transform="rotate(-0 302.024225 216.309154)">线性型</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m561d0e202c" x="308.524225" y="244.465609" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="302.024225" y="247.103547" transform="rotate(-0 302.024225 247.103547)">分段型</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m561d0e202c" x="308.524225" y="275.260001" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="302.024225" y="277.897939" transform="rotate(-0 302.024225 277.897939)">减速型</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#m561d0e202c" x="308.524225" y="306.054394" style="fill: #1f1f1f; stroke: #1f1f1f; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="302.024225" y="308.692331" transform="rotate(-0 302.024225 308.692331)">加速型</text>
+     </g>
+    </g>
+    <g id="text_48">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="276.43435" y="244.465609" transform="rotate(-90 276.43435 244.465609)">真实类别</text>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 308.524225 321.45159
+L 308.524225 167.479629
+" style="fill: none; stroke: #1f1f1f; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 462.496186 321.45159
+L 462.496186 167.479629
+" style="fill: none; stroke: #1f1f1f; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 308.524225 321.45159
+L 462.496186 321.45159
+" style="fill: none; stroke: #1f1f1f; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 308.524225 167.479629
+L 462.496186 167.479629
+" style="fill: none; stroke: #1f1f1f; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_49">
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(318.20396 180.793331)">585</text>
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(314.529936 188.540397)">97.5%</text>
+   </g>
+   <g id="text_50">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(350.904172 180.793331)">15</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(347.230149 188.540397)">2.5%</text>
+   </g>
+   <g id="text_51">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(383.604385 180.793331)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(378.024541 188.540397)">0.0%</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(414.398777 180.793331)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(408.818933 188.540397)">0.0%</text>
+   </g>
+   <g id="text_53">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(445.193169 180.793331)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(439.613325 188.540397)">0.0%</text>
+   </g>
+   <g id="text_54">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(320.10978 211.587723)">19</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(316.435757 219.334789)">3.2%</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(348.998352 211.587723)">578</text>
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(345.324328 219.334789)">96.3%</text>
+   </g>
+   <g id="text_56">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(383.604385 211.587723)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(378.024541 219.334789)">0.0%</text>
+   </g>
+   <g id="text_57">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(414.398777 211.587723)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(408.818933 219.334789)">0.0%</text>
+   </g>
+   <g id="text_58">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(445.193169 211.587723)">3</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(439.613325 219.334789)">0.5%</text>
+   </g>
+   <g id="text_59">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(322.0156 242.382115)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(316.435757 250.129181)">0.0%</text>
+   </g>
+   <g id="text_60">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(352.809993 242.382115)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(347.230149 250.129181)">0.0%</text>
+   </g>
+   <g id="text_61">
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(379.792744 242.382115)">581</text>
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(376.118721 250.129181)">96.8%</text>
+   </g>
+   <g id="text_62">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(414.398777 242.382115)">8</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(408.818933 250.129181)">1.3%</text>
+   </g>
+   <g id="text_63">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(443.287349 242.382115)">11</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(439.613325 250.129181)">1.8%</text>
+   </g>
+   <g id="text_64">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(322.0156 273.176508)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(316.435757 280.923573)">0.0%</text>
+   </g>
+   <g id="text_65">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(352.809993 273.176508)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(347.230149 280.923573)">0.0%</text>
+   </g>
+   <g id="text_66">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(383.604385 273.176508)">2</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(378.024541 280.923573)">0.3%</text>
+   </g>
+   <g id="text_67">
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(410.587136 273.176508)">598</text>
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(406.913113 280.923573)">99.7%</text>
+   </g>
+   <g id="text_68">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(445.193169 273.176508)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(439.613325 280.923573)">0.0%</text>
+   </g>
+   <g id="text_69">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(322.0156 303.9709)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(316.435757 311.717965)">0.0%</text>
+   </g>
+   <g id="text_70">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(350.904172 303.9709)">11</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(347.230149 311.717965)">1.8%</text>
+   </g>
+   <g id="text_71">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(383.604385 303.9709)">2</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(378.024541 311.717965)">0.3%</text>
+   </g>
+   <g id="text_72">
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(414.398777 303.9709)">0</text>
+    <text style="fill: #171717; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(408.818933 311.717965)">0.0%</text>
+   </g>
+   <g id="text_73">
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(441.381528 303.9709)">587</text>
+    <text style="fill: #ffffff; font: 6.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(437.707505 311.717965)">97.8%</text>
+   </g>
+   <g id="text_74">
+    <text style="fill: #272727; font: 700 8.5px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="290.047589" y="159.207703" transform="rotate(-0 290.047589 159.207703)">c</text>
+   </g>
+   <g id="text_75">
+    <text style="font: 700 8px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="385.510205" y="162.479629" transform="rotate(-0 385.510205 162.479629)">M1模拟测试（n=3000, Accuracy=0.976）</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_14">
+    <path d="M 479.820229 318.37215
+L 485.099268 318.37215
+L 485.099268 170.559068
+L 479.820229 170.559068
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAgAAADOCAYAAAADvkMiAAABEElEQVR4nO2YzQ7DMAiD2cT7v+4Oa5IddudDMklTKb2CsGsT9+f1+Y5hweVx2cyHxR0OdfM+HwLqidvs0PEGhAolUaiEDgDBJBdAxHXzASNKIGQOOsQGZj3i8NLZXJEPZx/+DTvsQyvIBzWKcSd1CJ7QYUIvyGqYUOEFNRAEc5AhQGnzDnYWpNyCc8EcaMKFOiAHeWkLOMiPg4vOZkE+yG42DBB9o+K6eSOzdC9wAnOIB1S8siIHHQLdTDQAxBY6xAiZ2ywIkPk6FLwuYj7cr0PCi+k6PISDCnG8SELs4UX8UEp8ZzEH1OF+DqNgHw6Hmgb+e0ALswMHYwh5Qm8yxA4cZKGYgw6BOlzTORwvzMx+hZTM5T2cp54AAAAASUVORK5CYII=" id="image2201516978" transform="scale(1 -1) translate(0 -148.32)" x="479.52" y="-169.92" width="5.76" height="148.32"/>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_16">
+     <g id="line2d_50">
+      <defs>
+       <path id="mc50c825f8b" d="M 0 0
+L 3 0
+" style="stroke: #272727; stroke-width: 0.75"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="318.37215" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_76">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="321.010088" transform="rotate(-0 491.599268 321.010088)">0</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="288.809534" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_77">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="291.447471" transform="rotate(-0 491.599268 291.447471)">20</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="259.246917" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_78">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="261.884855" transform="rotate(-0 491.599268 261.884855)">40</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="229.684301" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_79">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="232.322238" transform="rotate(-0 491.599268 232.322238)">60</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="200.121684" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_80">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="202.759622" transform="rotate(-0 491.599268 202.759622)">80</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#mc50c825f8b" x="485.099268" y="170.559068" style="fill: #272727; stroke: #272727; stroke-width: 0.75"/>
+      </g>
+     </g>
+     <g id="text_81">
+      <text style="fill: #272727; font: 6.6px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="491.599268" y="173.197005" transform="rotate(-0 491.599268 173.197005)">100</text>
+     </g>
+    </g>
+    <g id="text_82">
+     <text style="font: 7.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="508.454612" y="244.465609" transform="rotate(-270 508.454612 244.465609)">行归一化召回率（%）</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_15">
+    <path d="M 479.820229 318.37215
+L 482.459749 318.37215
+L 485.099268 318.37215
+L 485.099268 170.559068
+L 482.459749 170.559068
+L 479.820229 170.559068
+L 479.820229 318.37215
+z
+" style="fill: none; stroke: #1f1f1f; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_83">
+   <text style="font: 700 9.2px 'Noto Sans SC', 'Microsoft YaHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="258.71976" y="9.87425" transform="rotate(-0 258.71976 9.87425)">PASC-TCN源域预训练收敛与模拟测试性能</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1b8f251d4c">
+   <rect x="29.395094" y="30.715025" width="195.177378" height="91.242644"/>
+  </clipPath>
+  <clipPath id="pdf7bfe33bc">
+   <rect x="267.318807" y="30.715025" width="195.177378" height="91.242644"/>
+  </clipPath>
+  <clipPath id="p970e80a66b">
+   <rect x="308.524225" y="167.479629" width="153.971961" height="153.971961"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,82 @@
+{
+  "real_csv": "data/real6_near300_per_class_sg_verified_deduplicated.csv",
+  "output_dir": "results/03_component_ablation",
+  "variants": [
+    "TCN",
+    "PhysicsTCN",
+    "SpatialPhysicsTCN"
+  ],
+  "seeds": [
+    768,
+    1660,
+    1907,
+    1621,
+    1925
+  ],
+  "split_mode": "random",
+  "block_size_m": 1000.0,
+  "neighbors": 8,
+  "radius_m": 500.0,
+  "distance_scale_m": 180.0,
+  "epochs": 150,
+  "patience": 22,
+  "batch_size": 32,
+  "learning_rate": 0.0002,
+  "lambda_physics": 0.12,
+  "lambda_spatial": 0.06,
+  "fixed_split_seed": 521,
+  "class_names": [
+    "Stable",
+    "Linear",
+    "Piecewise",
+    "Decelerating",
+    "Accelerating",
+    "Undefined"
+  ],
+  "physical_features": [
+    "total_displacement",
+    "global_velocity",
+    "early_velocity",
+    "late_velocity",
+    "acceleration",
+    "max_rate_jump",
+    "curvature_rms",
+    "linear_residual_std",
+    "amplitude",
+    "monotonic_subsidence_ratio",
+    "late_early_velocity_ratio",
+    "input_velocity",
+    "coherence"
+  ],
+  "physics_scaler_center": [
+    -62.36000061035156,
+    -8.042709350585938,
+    -7.159342288970947,
+    -6.693830490112305,
+    -0.03522784635424614,
+    146.0999755859375,
+    36.362144470214844,
+    5.738358497619629,
+    73.48500061035156,
+    0.591093122959137,
+    0.8743007183074951,
+    -6.195323467254639,
+    0.6390000581741333
+  ],
+  "physics_scaler_iqr": [
+    52.95750427246094,
+    7.293222427368164,
+    11.390390396118164,
+    11.183868408203125,
+    1.5947983264923096,
+    84.16029357910156,
+    8.627437591552734,
+    4.761072158813477,
+    49.029998779296875,
+    0.08906883001327515,
+    1.4656636714935303,
+    6.442275047302246,
+    0.2860100269317627
+  ],
+  "neighbor_reference_policy": "train-only for train/validation/test; no test-label or test-feature leakage"
+}

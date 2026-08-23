@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "manifest_entries_checked": 71,
+  "export_counts": {
+    "svg": 13,
+    "pdf": 13,
+    "png": 13,
+    "tiff": 13
+  },
+  "svg_text_editable": true,
+  "tiff": {
+    "dpi": 600,
+    "compression": "DEFLATE",
+    "count": 13
+  },
+  "maximum_simulation_sg_reconstruction_error_mm": 0.0,
+  "maximum_real_sg_reconstruction_error_mm": 0.010000000000005116,
+  "formal_test_accuracy": {
+    "M1": 0.9763333333333334,
+    "M3": 0.9101338432122371,
+    "M4": 0.9235181644359465
+  },
+  "baseline_radar": {
+    "maximum_source_error": 0.0,
+    "models": [
+      "BiLSTM",
+      "PASC-TCN",
+      "TCN",
+      "Transformer"
+    ],
+    "n_training_seeds": 5
+  },
+  "absolute_private_paths_found": false,
+  "final_manifest_entries": 71
+}

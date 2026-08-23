@@ -1,0 +1,146 @@
+{
+  "backend": "Python/matplotlib only",
+  "retraining_performed": false,
+  "formal_seed": 521,
+  "exports": [
+    "svg editable text",
+    "pdf TrueType text",
+    "tiff 600 dpi Deflate",
+    "png 600 dpi"
+  ],
+  "sg_parameters": {
+    "window_length": 9,
+    "polyorder": 3
+  },
+  "representative_selection": "deterministic and recorded in CSV",
+  "reports": [
+    {
+      "figure": "Fig_S2",
+      "files": [
+        "results/10_paper_workflow_figures/step02_simulation/Fig_S2_simulation_generation_and_sg.svg",
+        "results/10_paper_workflow_figures/step02_simulation/Fig_S2_simulation_generation_and_sg.pdf",
+        "results/10_paper_workflow_figures/step02_simulation/Fig_S2_simulation_generation_and_sg.png",
+        "results/10_paper_workflow_figures/step02_simulation/Fig_S2_simulation_generation_and_sg.tiff"
+      ],
+      "n": 20000,
+      "panels": 15
+    },
+    {
+      "figure": "Fig_S3",
+      "files": [
+        "results/10_paper_workflow_figures/step03_sg/Fig_S3_real_sg_effect.svg",
+        "results/10_paper_workflow_figures/step03_sg/Fig_S3_real_sg_effect.pdf",
+        "results/10_paper_workflow_figures/step03_sg/Fig_S3_real_sg_effect.png",
+        "results/10_paper_workflow_figures/step03_sg/Fig_S3_real_sg_effect.tiff"
+      ],
+      "labeled_n": 1742,
+      "panels": 6
+    },
+    {
+      "figure": "Fig_S4",
+      "files": [
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4a_M1_pretraining_curves.svg",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4a_M1_pretraining_curves.pdf",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4a_M1_pretraining_curves.png",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4a_M1_pretraining_curves.tiff",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4b_M1_pretraining_confusion_matrix.svg",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4b_M1_pretraining_confusion_matrix.pdf",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4b_M1_pretraining_confusion_matrix.png",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4b_M1_pretraining_confusion_matrix.tiff",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4_M1_pretraining_combined.svg",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4_M1_pretraining_combined.pdf",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4_M1_pretraining_combined.png",
+        "results/10_paper_workflow_figures/step04_pretrain/Fig_S4_M1_pretraining_combined.tiff"
+      ],
+      "best_epoch": 9,
+      "test_accuracy": 0.9763333333333334
+    },
+    {
+      "figure": "Fig_S5",
+      "files": [
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5a_M3_M4_learning_curves.svg",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5a_M3_M4_learning_curves.pdf",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5a_M3_M4_learning_curves.png",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5a_M3_M4_learning_curves.tiff",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M3_confusion_matrix.svg",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M3_confusion_matrix.pdf",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M3_confusion_matrix.png",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M3_confusion_matrix.tiff",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M4_confusion_matrix.svg",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M4_confusion_matrix.pdf",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M4_confusion_matrix.png",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5M4_confusion_matrix.tiff",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5_M3_M4_transfer_combined.svg",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5_M3_M4_transfer_combined.pdf",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5_M3_M4_transfer_combined.png",
+        "results/10_paper_workflow_figures/step05_transfer/Fig_S5_M3_M4_transfer_combined.tiff"
+      ],
+      "m3_test_accuracy": 0.9101338432122371,
+      "m4_test_accuracy": 0.9235181644359465
+    },
+    {
+      "figure": "Fig_S6",
+      "comparison_models": [
+        "TCN",
+        "BiLSTM",
+        "Transformer",
+        "PASC-TCN"
+      ],
+      "excluded_models": [
+        "ROCKET"
+      ],
+      "classes": [
+        "Stable",
+        "Linear",
+        "Piecewise",
+        "Decelerating",
+        "Accelerating",
+        "Undefined"
+      ],
+      "metrics": [
+        "Precision",
+        "Recall",
+        "F1"
+      ],
+      "scale": "linear 0-100% shared across all panels",
+      "n_training_seeds": 5,
+      "training_seeds": [
+        768,
+        1660,
+        1907,
+        1621,
+        1925
+      ],
+      "fixed_split_seed": 521,
+      "formal_source": "results/02_baseline_comparison/patent_main_per_class_summary.csv",
+      "source_data": [
+        "results/10_paper_workflow_figures/step06_baseline_radar/baseline_radar_source_data.csv",
+        "results/10_paper_workflow_figures/step06_baseline_radar/baseline_radar_macro_summary.csv"
+      ],
+      "files": [
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.svg",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.pdf",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.png",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.tiff",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.svg",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.pdf",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.png",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.tiff",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.svg",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.pdf",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.png",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.tiff",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.svg",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.pdf",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.png",
+        "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.tiff"
+      ],
+      "exports": [
+        "svg editable text",
+        "pdf TrueType text",
+        "png 600 dpi",
+        "tiff 600 dpi Deflate"
+      ]
+    }
+  ]
+}

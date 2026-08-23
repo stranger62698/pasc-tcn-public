@@ -1,0 +1,9 @@
+﻿{
+  "check": "Full-area inference implementation reproduced the fixed M4 labeled test metrics",
+  "test_rows": 523,
+  "expected_accuracy": 0.9235181644359465,
+  "actual_accuracy": 0.9235181644359465,
+  "expected_macro_f1": 0.9226344170657538,
+  "actual_macro_f1": 0.9226344170657538,
+  "passed": true
+}

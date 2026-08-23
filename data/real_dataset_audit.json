@@ -1,0 +1,19 @@
+{
+  "file": "real6_near300_per_class_sg_verified_deduplicated.csv",
+  "rows": 1742,
+  "columns": 254,
+  "date_columns": 248,
+  "class_counts": {
+    "0": 300,
+    "1": 297,
+    "2": 281,
+    "3": 297,
+    "4": 293,
+    "5": 274
+  },
+  "duplicate_coordinate_rows": 0,
+  "duplicate_coordinate_extra_rows": 0,
+  "missing_coherence": 0,
+  "missing_velocity": 0,
+  "sha256": "e2740b4c20b82357f1acc1f67230fa3972fa9ee624ad1e5073cbfb8c324a8265"
+}

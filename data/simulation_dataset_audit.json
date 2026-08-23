@@ -1,0 +1,15 @@
+{
+  "file": "SG_simulated_insar_20000_physics_v3.csv",
+  "rows": 20000,
+  "columns": 253,
+  "date_columns": 248,
+  "class_counts": {
+    "0": 4000,
+    "1": 4000,
+    "2": 4000,
+    "3": 4000,
+    "4": 4000
+  },
+  "noise_rule": "Gaussian white noise, sigma=5 mm",
+  "sha256": "a65732273afd0a6815a78a0c98bcd1205f24ff5daefd5a70312fdd96cd3f19b2"
+}

@@ -1,0 +1,37 @@
+{
+  "real_rows": 1742,
+  "fixed_training_pool_rows": 1036,
+  "fixed_validation_rows": 183,
+  "fixed_test_rows": 523,
+  "nested_train_sizes": {
+    "5%": 48,
+    "10%": 100,
+    "20%": 204,
+    "40%": 411,
+    "60%": 619,
+    "80%": 826,
+    "100%": 1036
+  },
+  "single_deterministic_seed": 521,
+  "source_pretrain_rows": 20000,
+  "source_best_epoch": 27,
+  "source_best_macro_f1": 0.9776780095199216,
+  "source_pretrain_time_s": 34.93794159999743,
+  "M4_accuracy_first_pct": 84.13001912045888,
+  "M4_accuracy_last_pct": 92.54302103250478,
+  "M4_accuracy_gain_pct_point": 8.413001912045893,
+  "M4_macro_f1_first_pct": 83.62512052429611,
+  "M4_macro_f1_last_pct": 92.48049721568047,
+  "M4_macro_f1_gain_pct_point": 8.855376691384365,
+  "M4_accuracy_spearman_rho": 0.9642857142857145,
+  "M4_accuracy_spearman_p": 0.0004541491691941689,
+  "M4_macro_f1_spearman_rho": 0.9642857142857145,
+  "M4_macro_f1_spearman_p": 0.0004541491691941689,
+  "M4_smallest_vs_full_mcnemar": {
+    "First_Correct_Second_Wrong": 15,
+    "First_Wrong_Second_Correct": 59,
+    "Discordant": 74,
+    "McNemar_Exact_p": 2.5534220074411045e-07
+  },
+  "important": "A single training seed cannot quantify optimization variance. The McNemar test compares paired predictions on the same fixed test set."
+}

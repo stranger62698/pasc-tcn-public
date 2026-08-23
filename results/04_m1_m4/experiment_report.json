@@ -1,0 +1,19 @@
+{
+  "model_name": "PASC-TCN",
+  "seed": 521,
+  "device": "cuda",
+  "real_rows": 1742,
+  "real_split": {
+    "train": 1036,
+    "validation": 183,
+    "test": 523
+  },
+  "simulated_rows": 20000,
+  "important_protocol_note": "M3 and M4 use identical real train/validation/test indices. M1/M2 omit the spatial branch because the simulated samples do not have trustworthy geographic coordinates.",
+  "strategies": {
+    "M1": "M1 模拟训练-模拟测试",
+    "M2": "M2 模拟训练-真实测试",
+    "M3": "M3 真实样本直接训练",
+    "M4": "M4 模拟预训练-真实微调"
+  }
+}

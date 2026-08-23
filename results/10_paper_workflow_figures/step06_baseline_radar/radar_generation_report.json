@@ -1,0 +1,64 @@
+{
+  "figure": "Fig_S6",
+  "comparison_models": [
+    "TCN",
+    "BiLSTM",
+    "Transformer",
+    "PASC-TCN"
+  ],
+  "excluded_models": [
+    "ROCKET"
+  ],
+  "classes": [
+    "Stable",
+    "Linear",
+    "Piecewise",
+    "Decelerating",
+    "Accelerating",
+    "Undefined"
+  ],
+  "metrics": [
+    "Precision",
+    "Recall",
+    "F1"
+  ],
+  "scale": "linear 0-100% shared across all panels",
+  "n_training_seeds": 5,
+  "training_seeds": [
+    768,
+    1660,
+    1907,
+    1621,
+    1925
+  ],
+  "fixed_split_seed": 521,
+  "formal_source": "results/02_baseline_comparison/patent_main_per_class_summary.csv",
+  "source_data": [
+    "results/10_paper_workflow_figures/step06_baseline_radar/baseline_radar_source_data.csv",
+    "results/10_paper_workflow_figures/step06_baseline_radar/baseline_radar_macro_summary.csv"
+  ],
+  "files": [
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.svg",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.pdf",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.png",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6a_precision_radar.tiff",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.svg",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.pdf",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.png",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6b_recall_radar.tiff",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.svg",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.pdf",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.png",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6c_f1_radar.tiff",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.svg",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.pdf",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.png",
+    "results/10_paper_workflow_figures/step06_baseline_radar/Fig_S6_baseline_classwise_radar_combined.tiff"
+  ],
+  "exports": [
+    "svg editable text",
+    "pdf TrueType text",
+    "png 600 dpi",
+    "tiff 600 dpi Deflate"
+  ]
+}

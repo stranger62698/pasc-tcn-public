@@ -1,0 +1,16 @@
+﻿class_id,class_name,representative_rank,row_index,subtype,endpoint_mm,roughness_mm,selection_rule
+0,Stable,1,3985,near_zero_trend,-1.9922737,7.46396615,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+0,Stable,2,3215,near_zero_trend,-5.111168,7.26038265,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+0,Stable,3,2625,near_zero_trend,-9.131026,7.65425059,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+1,Linear,1,5375,mild_linear,-47.348125,9.204999549999997,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+1,Linear,2,7922,moderate_linear,-97.41714,8.841417,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+1,Linear,3,4165,moderate_linear,-163.85179,9.470621000000007,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+2,Piecewise,1,10359,stable_to_subsidence,-63.401947,7.451999999999999,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+2,Piecewise,2,8546,subsidence_to_stable,-93.11952,7.529910000000001,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+2,Piecewise,3,10080,pause_then_resume,-122.5299,7.777772999999998,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+3,Decelerating,1,15422,exponential_consolidation,-64.62151,8.5608012,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+3,Decelerating,2,15976,logarithmic_consolidation,-108.57133,7.981438999999998,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+3,Decelerating,3,13339,logarithmic_consolidation,-151.38045,8.778336500000004,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+4,Accelerating,1,16635,delayed_acceleration,-67.22446,8.65315795,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+4,Accelerating,2,16269,power_acceleration,-110.43913,8.775202362249997,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness
+4,Accelerating,3,18338,delayed_acceleration,-154.44281,8.4587455,non-boundary 20/50/80% quantiles of |endpoint| + 0.15*roughness

@@ -1,0 +1,31 @@
+{
+  "experiment_seeds": [
+    1521,
+    2521,
+    3521
+  ],
+  "fixed_split_seed": 521,
+  "fractions": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "train_sizes": {
+    "5%": 48,
+    "10%": 100,
+    "20%": 204,
+    "40%": 411,
+    "60%": 619,
+    "80%": 826,
+    "100%": 1036
+  },
+  "fixed_training_pool_rows": 1036,
+  "fixed_validation_rows": 183,
+  "fixed_test_rows": 523,
+  "source_checkpoint": "results/05_sample_size_convergence/source_temporal_physics_pretrained.pth",
+  "important": "Each seed controls the nested training subset, model initialization, and loader order. M3 and M4 are paired within the same seed. The validation/test split and source checkpoint remain fixed."
+}

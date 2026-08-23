@@ -1,0 +1,6 @@
+﻿,Stable,Linear,Piecewise,Decelerating,Accelerating
+Stable,585,15,0,0,0
+Linear,19,578,0,0,3
+Piecewise,0,0,581,8,11
+Decelerating,0,0,2,598,0
+Accelerating,0,11,2,0,587

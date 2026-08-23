@@ -1,0 +1,7 @@
+﻿,Stable,Linear,Piecewise,Decelerating,Accelerating,Undefined
+Stable,89,0,0,0,0,1
+Linear,0,84,0,2,3,0
+Piecewise,0,3,65,3,6,8
+Decelerating,0,3,1,84,0,1
+Accelerating,1,1,2,0,80,4
+Undefined,0,1,4,1,2,74

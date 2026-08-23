@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="748.55952pt" height="302.15952pt" viewBox="0 0 748.55952 302.15952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-07-24T20:59:59.957227</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.7.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.15952 
+L 748.55952 302.15952 
+L 748.55952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.915 268.368114 
+L 370.53576 268.368114 
+L 370.53576 18.4725 
+L 34.915 18.4725 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 50.170489 414.140555 
+L 68.434103 414.140555 
+L 68.434103 241.822983 
+L 50.170489 241.822983 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 103.887 414.140555 
+L 122.150614 414.140555 
+L 122.150614 199.605162 
+L 103.887 199.605162 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 157.603511 414.140555 
+L 175.867125 414.140555 
+L 175.867125 148.817525 
+L 157.603511 148.817525 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 211.320022 414.140555 
+L 229.583635 414.140555 
+L 229.583635 112.617515 
+L 211.320022 112.617515 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 265.036533 414.140555 
+L 283.300146 414.140555 
+L 283.300146 86.765065 
+L 265.036533 86.765065 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 318.753044 414.140555 
+L 337.016657 414.140555 
+L 337.016657 81.647221 
+L 318.753044 81.647221 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 68.434103 414.140555 
+L 86.697716 414.140555 
+L 86.697716 145.601147 
+L 68.434103 145.601147 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 122.150614 414.140555 
+L 140.414227 414.140555 
+L 140.414227 109.558699 
+L 122.150614 109.558699 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 175.867125 414.140555 
+L 194.130738 414.140555 
+L 194.130738 67.594612 
+L 175.867125 67.594612 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 229.583635 414.140555 
+L 247.847249 414.140555 
+L 247.847249 61.685135 
+L 229.583635 61.685135 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 283.300146 414.140555 
+L 301.56376 414.140555 
+L 301.56376 54.884404 
+L 283.300146 54.884404 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 337.016657 414.140555 
+L 355.280271 414.140555 
+L 355.280271 48.602418 
+L 337.016657 48.602418 
+z
+" clip-path="url(#p2b19abdf2e)" style="fill: #d55e00"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m10e83fb4fc" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="68.434103" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="68.434103" y="282.562489" transform="rotate(-0 68.434103 282.562489)">100</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="122.150614" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="122.150614" y="282.562489" transform="rotate(-0 122.150614 282.562489)">204</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="175.867125" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="175.867125" y="282.562489" transform="rotate(-0 175.867125 282.562489)">411</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="229.583635" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="229.583635" y="282.562489" transform="rotate(-0 229.583635 282.562489)">619</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="283.300146" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="283.300146" y="282.562489" transform="rotate(-0 283.300146 282.562489)">826</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="337.016657" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="337.016657" y="282.562489" transform="rotate(-0 337.016657 282.562489)">1036</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="202.72538" y="296.793583" transform="rotate(-0 202.72538 296.793583)">真实训练样本数</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 34.915 247.543479 
+L 370.53576 247.543479 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="md2b5c3f386" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="247.543479" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="251.140667" transform="rotate(-0 27.915 251.140667)">40</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 34.915 205.89421 
+L 370.53576 205.89421 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="205.89421" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="209.491398" transform="rotate(-0 27.915 209.491398)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 34.915 164.244941 
+L 370.53576 164.244941 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="164.244941" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="167.842129" transform="rotate(-0 27.915 167.842129)">60</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 34.915 122.595672 
+L 370.53576 122.595672 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="122.595672" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="126.19286" transform="rotate(-0 27.915 126.19286)">70</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 34.915 80.946403 
+L 370.53576 80.946403 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="80.946403" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="84.543591" transform="rotate(-0 27.915 84.543591)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 34.915 39.297134 
+L 370.53576 39.297134 
+" clip-path="url(#p2b19abdf2e)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="34.915" y="39.297134" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="27.915" y="42.894322" transform="rotate(-0 27.915 42.894322)">90</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="10.87375" y="143.420307" transform="rotate(-90 10.87375 143.420307)">前10轮平均验证Macro-F1 (%)</text>
+    </g>
+   </g>
+   <g id="patch_15">
+    <path d="M 34.915 268.368114 
+L 34.915 18.4725 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 34.915 268.368114 
+L 370.53576 268.368114 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font: 700 12px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="202.72538" y="12.4725" transform="rotate(-0 202.72538 12.4725)">a  早期学习效率</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_17">
+     <path d="M 217.524822 241.402489 
+L 237.524822 241.402489 
+L 237.524822 234.402489 
+L 217.524822 234.402489 
+z
+" style="fill: #0072b2"/>
+    </g>
+    <g id="text_16">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="245.524822" y="241.402489" transform="rotate(-0 245.524822 241.402489)">M3 真实样本直接训练</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 217.524822 256.882176 
+L 237.524822 256.882176 
+L 237.524822 249.882176 
+L 217.524822 249.882176 
+z
+" style="fill: #d55e00"/>
+    </g>
+    <g id="text_17">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="245.524822" y="256.882176" transform="rotate(-0 245.524822 256.882176)">M4 模拟预训练+真实微调</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_19">
+    <path d="M 410.05876 268.368114 
+L 745.67952 268.368114 
+L 745.67952 18.4725 
+L 410.05876 18.4725 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 0 0 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 449.79857 268.368114 
+L 470.270594 268.368114 
+L 470.270594 30.372291 
+L 449.79857 30.372291 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 510.010404 268.368114 
+L 530.482427 268.368114 
+L 530.482427 197.612599 
+L 510.010404 197.612599 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 570.222237 268.368114 
+L 590.694261 268.368114 
+L 590.694261 223.341877 
+L 570.222237 223.341877 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 630.434071 268.368114 
+L 650.906094 268.368114 
+L 650.906094 239.422676 
+L 630.434071 239.422676 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 690.645904 268.368114 
+L 711.117928 268.368114 
+L 711.117928 236.206516 
+L 690.645904 236.206516 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 0 0 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 0 0 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 530.482427 268.368114 
+L 550.95445 268.368114 
+L 550.95445 242.638836 
+L 530.482427 242.638836 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 590.694261 268.368114 
+L 611.166284 268.368114 
+L 611.166284 232.990356 
+L 590.694261 232.990356 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 650.906094 268.368114 
+L 671.378117 268.368114 
+L 671.378117 236.206516 
+L 650.906094 236.206516 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 711.117928 268.368114 
+L 731.589951 268.368114 
+L 731.589951 252.287315 
+L 711.117928 252.287315 
+z
+" clip-path="url(#p9a128f24f5)" style="fill: #d55e00"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="410.05876" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="410.05876" y="282.562489" transform="rotate(-0 410.05876 282.562489)">100</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="470.270594" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="470.270594" y="282.562489" transform="rotate(-0 470.270594 282.562489)">204</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="530.482427" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="530.482427" y="282.562489" transform="rotate(-0 530.482427 282.562489)">411</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="590.694261" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="590.694261" y="282.562489" transform="rotate(-0 590.694261 282.562489)">619</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="650.906094" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="650.906094" y="282.562489" transform="rotate(-0 650.906094 282.562489)">826</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m10e83fb4fc" x="711.117928" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="711.117928" y="282.562489" transform="rotate(-0 711.117928 282.562489)">1036</text>
+     </g>
+    </g>
+    <g id="text_24">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="577.86914" y="296.793583" transform="rotate(-0 577.86914 296.793583)">真实训练样本数</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_25">
+      <path d="M 410.05876 268.368114 
+L 745.67952 268.368114 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="268.368114" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="271.965301" transform="rotate(-0 403.05876 271.965301)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_27">
+      <path d="M 410.05876 236.206516 
+L 745.67952 236.206516 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="236.206516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="239.803704" transform="rotate(-0 403.05876 239.803704)">10</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29">
+      <path d="M 410.05876 204.044918 
+L 745.67952 204.044918 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="204.044918" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="207.642106" transform="rotate(-0 403.05876 207.642106)">20</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_31">
+      <path d="M 410.05876 171.883321 
+L 745.67952 171.883321 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="171.883321" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="175.480508" transform="rotate(-0 403.05876 175.480508)">30</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_33">
+      <path d="M 410.05876 139.721723 
+L 745.67952 139.721723 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="139.721723" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="143.318911" transform="rotate(-0 403.05876 143.318911)">40</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_35">
+      <path d="M 410.05876 107.560125 
+L 745.67952 107.560125 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="107.560125" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="111.157313" transform="rotate(-0 403.05876 111.157313)">50</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_37">
+      <path d="M 410.05876 75.398528 
+L 745.67952 75.398528 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="75.398528" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="78.995715" transform="rotate(-0 403.05876 78.995715)">60</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_39">
+      <path d="M 410.05876 43.23693 
+L 745.67952 43.23693 
+" clip-path="url(#p9a128f24f5)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.85; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#md2b5c3f386" x="410.05876" y="43.23693" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font: 9px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="403.05876" y="46.834118" transform="rotate(-0 403.05876 46.834118)">70</text>
+     </g>
+    </g>
+    <g id="text_33">
+     <text style="font: 10px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="386.01751" y="143.420307" transform="rotate(-90 386.01751 143.420307)">首次达到90%所需轮次</text>
+    </g>
+   </g>
+   <g id="patch_32">
+    <path d="M 410.05876 268.368114 
+L 410.05876 18.4725 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 410.05876 268.368114 
+L 745.67952 268.368114 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_34">
+    <text style="font: 700 12px 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="577.86914" y="12.4725" transform="rotate(-0 577.86914 12.4725)">b  达到90%性能阈值的速度</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2b19abdf2e">
+   <rect x="34.915" y="18.4725" width="335.62076" height="249.895614"/>
+  </clipPath>
+  <clipPath id="p9a128f24f5">
+   <rect x="410.05876" y="18.4725" width="335.62076" height="249.895614"/>
+  </clipPath>
+ </defs>
+</svg>
